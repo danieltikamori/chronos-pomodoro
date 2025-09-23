@@ -1,0 +1,23 @@
+# Autodetect text files
+* text=auto
+* text eol=lf
+/mvnw text eol=lf
+*.cmd text eol=crlf
+/gradlew text eol=lf
+# ...Unless the name matches the following
+# overriding patterns
+# Definitively text files
+*.txt text
+*.c text
+*.h text
+# Declare files that will always have CRLF line endings on checkout.
+*.sln text eol=crlf
+*.bat text eol=crlf
+# Ensure those won't be messed up with
+*.jar binary
+*.jpg binary
+*.data binary
+*.png binary
+*.gif binary
+*.ico binary
+\#[[:space:]]Autodetect[[:space:]]text[[:space:]]files[[:space:]]*[[:space:]]text=auto[[:space:]]*[[:space:]]text[[:space:]]eol=lf[[:space:]][[:space:]]/mvnw[[:space:]]text[[:space:]]eol=lf[[:space:]]*.cmd[[:space:]]text[[:space:]]eol=crlf[[:space:]][[:space:]]/gradlew[[:space:]]text[[:space:]]eol=lf[[:space:]][[:space:]]\#[[:space:]]...Unless[[:space:]]the[[:space:]]name[[:space:]]matches[[:space:]]the[[:space:]]following[[:space:]]\#[[:space:]]overriding[[:space:]]patterns[[:space:]][[:space:]]\#[[:space:]]Definitively[[:space:]]text[[:space:]]files[[:space:]]*.txt[[:space:]]text[[:space:]]*.c[[:space:]]text[[:space:]]*.h[[:space:]]text[[:space:]][[:space:]]\#[[:space:]]Declare[[:space:]]files[[:space:]]that[[:space:]]will[[:space:]]always[[:space:]]have[[:space:]]CRLF[[:space:]]line[[:space:]]endings[[:space:]]on[[:space:]]checkout.[[:space:]]*.sln[[:space:]]text[[:space:]]eol=crlf[[:space:]]*.bat[[:space:]]text[[:space:]]eol=crlf[[:space:]][[:space:]]\#[[:space:]]Ensure[[:space:]]those[[:space:]]won't[[:space:]]be[[:space:]]messed[[:space:]]up[[:space:]]with[[:space:]]*.jar[[:space:]]binary[[:space:]]*.jpg[[:space:]]binary[[:space:]]*.data[[:space:]]binary[[:space:]]*.png[[:space:]]binary[[:space:]]*.gif[[:space:]]binary[[:space:]]*.ico[[:space:]]binary filter=lfs diff=lfs merge=lfs -text
